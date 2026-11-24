@@ -23,7 +23,7 @@
         },
         {
             "matchManagers": ["dockerfile"],
-            "matchPackageNames": ["nginxinc/nginx-unprivileged"],
+            "matchPackageNames": ["nginx/nginx-unprivileged"],
             "fileMatch": ["Dockerfile$"],
             "labels": ["docker-image"],
             "versioning": "docker",
